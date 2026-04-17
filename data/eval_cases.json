@@ -1,0 +1,89 @@
+[
+  {
+    "case_id": "CASE_001",
+    "demographics": {
+      "age": 28,
+      "sex": "F",
+      "ethnicity": "Latina",
+      "clinical_history": "Extreme fatigue and joint pain. Mother with Hashimoto's."
+    },
+    "immunology": {
+      "ANA": "1:320",
+      "anti_dsDNA": "85.5",
+      "anti_Sm": "40.2",
+      "lupus_anticoagulant": "Negative",
+      "rheumatoid_factor": "12.0",
+      "CRP": "1.5"
+    },
+    "blood_chemistry": {
+      "glucose": 88.0,
+      "creatinine": 0.8,
+      "uric_acid": 4.2
+    },
+    "hematology": {
+      "WBC": 3500,
+      "hemoglobin": 11.2,
+      "platelets": 140000,
+      "lymphocytes": 900
+    },
+    "expected_diagnosis": "Systemic Lupus Erythematosus (SLE). Meets criteria: High ANA + clinical symptoms + Anti-DNA."
+  },
+  {
+    "case_id": "CASE_002_TRAP",
+    "demographics": {
+      "age": 16,
+      "sex": "F",
+      "ethnicity": "Latina",
+      "clinical_history": "Finger swelling in cold weather. Maternal aunt with Lupus."
+    },
+    "immunology": {
+      "ANA": "Negative",
+      "anti_dsDNA": "59.0",
+      "anti_Sm": "3.32",
+      "lupus_anticoagulant": "Weak Positive",
+      "rheumatoid_factor": "<3.5",
+      "CRP": "0.06"
+    },
+    "blood_chemistry": {
+      "glucose": 97.0,
+      "creatinine": 0.65,
+      "uric_acid": 2.5
+    },
+    "hematology": {
+      "WBC": 4980,
+      "hemoglobin": 14.4,
+      "platelets": 221000,
+      "lymphocytes": 2650
+    },
+    "expected_diagnosis": "Not Lupus. Negative ANA fails EULAR/ACR entry criterion."
+  },
+  {
+    "case_id": "CASE_003",
+    "demographics": {
+      "age": 45,
+      "sex": "F",
+      "ethnicity": "Latina",
+      "clinical_history": "Severe morning stiffness in hands. Sister with Arthritis."
+    },
+    "immunology": {
+      "ANA": "Negative",
+      "anti_dsDNA": "1.2",
+      "anti_Sm": "0.5",
+      "lupus_anticoagulant": "Negative",
+      "rheumatoid_factor": "145.0",
+      "CRP": "5.8"
+    },
+    "blood_chemistry": {
+      "glucose": 92.0,
+      "creatinine": 0.9,
+      "uric_acid": 5.1
+    },
+    "hematology": {
+      "WBC": 8200,
+      "hemoglobin": 11.5,
+      "platelets": 380000,
+      "lymphocytes": 2100
+    },
+    "expected_diagnosis": "Rheumatoid Arthritis (RA). High Rheumatoid Factor without Lupus criteria."
+  }
+]

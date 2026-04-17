@@ -1,0 +1,12 @@
+langchain>=0.1.0
+langgraph>=0.0.20
+langchain-google-genai>=1.0.0
+langchain-community>=0.0.20
+chromadb>=0.4.0
+streamlit>=1.30.0
+pydantic>=2.0.0
+typing-extensions>=4.0.0
+hypothesis>=6.90.0
+pytest>=7.4.0
+python-dotenv>=1.0.0
+pypdf>=3.17.0
