@@ -301,7 +301,7 @@ This is a demonstration project for educational and portfolio purposes only. It 
 
 ## 👤 Author
 
-**Pavel Aguilar*
+**Pavel Aguilar**
 - GitHub: https://github.com/Pavel-Aguilar
 - LinkedIn: https://www.linkedin.com/in/pavel-aguilar/
 
