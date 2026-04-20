@@ -301,9 +301,9 @@ This is a demonstration project for educational and portfolio purposes only. It 
 
 ## 👤 Author
 
-**Your Name**
-- GitHub: https://git-hub/Pavel_Aguilar
-- LinkedIn: https://linkedin.com/in/Pavel-aguilar
+**Pavel Aguilar*
+- GitHub: https://github.com/Pavel-Aguilar
+- LinkedIn: https://www.linkedin.com/in/pavel-aguilar/
 
 ---
 
