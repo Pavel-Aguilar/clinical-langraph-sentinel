@@ -120,7 +120,7 @@ Includes 3 carefully designed test cases:
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/clinical-agent-sentinel.git
+git clone https://github.com/pavel-aguilar/clinical-agent-sentinel.git
 cd clinical-agent-sentinel
 ```
 
@@ -132,7 +132,7 @@ pip install -r requirements.txt
 3. **Set up environment variables**
 Create a `.env` file in the project root:
 ```bash
-GOOGLE_API_KEY=your_gemini_api_key_here
+GOOGLE_API_KEY=GEM_API_KEY
 CHROMADB_PATH=./data/chromadb
 ```
 
